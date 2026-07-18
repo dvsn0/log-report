@@ -1,0 +1,77 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 6,
+            "passed": 5,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784409149.0756004,
+            "stop": 1784409149.090765
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0002729999999999677,
+                "start": 1784409149.0856192,
+                "stop": 1784409149.0859978,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_is_valid_json_object",
+                "status": "passed",
+                "duration": 0.00027987400000029083,
+                "start": 1784409149.0860755,
+                "stop": 1784409149.086431,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_keys",
+                "status": "passed",
+                "duration": 0.00025229100000023763,
+                "start": 1784409149.0865157,
+                "stop": 1784409149.0868373,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0002545829999998084,
+                "start": 1784409149.0868926,
+                "stop": 1784409149.0901067,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "report = {'top_path': '/index.html', 'total_requests': 5, 'unique_ips': 3}\n\n    def test_total_requests(report):\n        \"\"\"Instruction criterion 1: total_requests is an integer count of non-empty log lines.\"\"\"\n        value = report[\"total_requests\"]\n        assert isinstance(value, int) and not isinstance(value, bool), (\n            f\"total_requests must be an integer, got {type(value).__name__}\"\n        )\n>       assert value == 6\nE       assert 5 == 6\n\n/tests/test_outputs.py:44: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00018570800000050625,
+                "start": 1784409149.090168,
+                "stop": 1784409149.0904157,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00016812500000007446,
+                "start": 1784409149.0904696,
+                "stop": 1784409149.0906878,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
